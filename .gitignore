@@ -16,6 +16,8 @@ data/*/*
 !data/**/*.time.json
 !data/**/*.behavior_level.json
 !data/**/*.behavior_schema.json
+!data/**/*.metadata.json
+!data/**/README.md
 scripts/test.sh
 *.pth
 *.ipynb
